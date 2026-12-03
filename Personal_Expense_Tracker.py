@@ -180,12 +180,12 @@ def search_expense():
         print("Expense not found!")
 
 
-# 11. Main Function
+
 def main():
 
     create_file()
 
-    # While Loop
+    
     while True:
 
         print("\n===== PERSONAL EXPENSE TRACKER =====")
@@ -230,6 +230,6 @@ def main():
             print("Please enter a number!")
 
 
-# Program Execution
+
 if __name__ == "__main__":
     main()
