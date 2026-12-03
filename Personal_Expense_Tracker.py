@@ -56,7 +56,7 @@ def add_expense():
             print("Invalid category!")
             return
 
-        # Generate unique ID
+        
         if expenses:
             expense_id = max(int(item["ID"]) for item in expenses) + 1
         else:
@@ -81,8 +81,6 @@ def add_expense():
     except Exception as error:
         print("Error:", error)
 
-
-# 6. Function to View Expenses
 def view_expenses():
     expenses = load_expenses()
 
@@ -132,8 +130,6 @@ def update_expense():
     except Exception as error:
         print("Error:", error)
 
-
-# 8. Function to Delete Expense
 def delete_expense():
     expenses = load_expenses()
 
@@ -150,8 +146,6 @@ def delete_expense():
     else:
         print("Expense ID not found!")
 
-
-# 9. Function to Calculate Total
 def total_expense():
     expenses = load_expenses()
 
@@ -162,8 +156,6 @@ def total_expense():
 
     print("Total Expense: Rs.", total)
 
-
-# 10. Function to Search Expense
 def search_expense():
     expenses = load_expenses()
 
